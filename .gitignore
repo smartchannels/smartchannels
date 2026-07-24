@@ -33,3 +33,8 @@ coverage/
 # OS
 .DS_Store
 Thumbs.db
+
+# Operator go-helper artifacts (siteops/docs/GO-HELPER-CONVENTION.md)
+/go
+/go.sh
+/go.log
