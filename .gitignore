@@ -36,5 +36,8 @@ Thumbs.db
 
 # Operator go-helper artifacts (siteops/docs/GO-HELPER-CONVENTION.md)
 /go
+/ok
 /go.sh
+/ok.sh
 /go.log
+/ok.log
