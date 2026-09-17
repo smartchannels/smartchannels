@@ -41,3 +41,7 @@ Thumbs.db
 /ok.sh
 /go.log
 /ok.log
+
+# macOS metadata
+._.DS_Store
+._*
